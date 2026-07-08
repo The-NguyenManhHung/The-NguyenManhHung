@@ -3,7 +3,7 @@
 
 - 📄 別の名前 **グエンマンフン**
 
-- 🔭 I’m currently study about **Geoscience and Civil Engineering**
+- 🔭 I’m currently study in **Geoscience and Civil Engineering**
 
 - 🌱 I’m currently the president of [Vietnamese students association in Kanazawa](https://www.facebook.com/vietkindai/)
 
